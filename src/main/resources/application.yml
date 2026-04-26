@@ -1,0 +1,20 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://sumitk91197_db_user:IL2zDM9cX0FAaOgr@cluster7.ckn4omz.mongodb.net/?appName=Cluster7
+      database: journaldb
+      auto-index-creation: true
+
+  main:
+    allow-circular-references: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /journal
+
+logging:
+  level:
+    com:
+        example:
+            journalApp: TRACE
